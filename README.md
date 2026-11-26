@@ -1,6 +1,7 @@
 # 发票邮件处理
 
 给通过邮件接收发票和行程单、需要整理个人报销材料的人使用。以往要逐封打开邮件、下载票据、抄录字段，再核对发票和行程单的对应关系。现在可以在一个页面发起批量处理，下载本轮汇总表和票据 PDF，并按提示回原邮件核对有疑问的记录。
+
 https://fapiaotask-xey27ydtbwpt8vhupwdkgw.streamlit.app/
 <img width="2324" height="765" alt="image" src="https://github.com/user-attachments/assets/28c5bc7a-fd0b-4b25-8c20-1f2dae03a415" />
 
